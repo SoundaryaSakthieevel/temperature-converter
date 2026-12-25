@@ -11,15 +11,13 @@ It rejects non-numeric input and temperatures below absolute zero.
     ./temperature_converter          (Windows: temperature_converter.exe)
 
 ## Screenshots
-Put your screenshots in a `screenshots` folder, then check these file names.
-
-![Celsius to Fahrenheit](screenshots/c_to_f.png)
-![Fahrenheit to Celsius](screenshots/f_to_c.png)
-![Invalid input](screenshots/invalid.png)
+<img width="959" height="559" alt="Screenshot 2026-12-24 124320" src="https://github.com/user-attachments/assets/a83eed56-575b-4a2e-8cb7-e3d4a1afe7da" />
+<img width="959" height="559" alt="Screenshot 2026-12-24 124448" src="https://github.com/user-attachments/assets/cb8d842e-e999-4628-8926-bd0c36aafd59" />
+<img width="959" height="559" alt="Screenshot 2026-12-24 124555" src="https://github.com/user-attachments/assets/b97cddbb-3213-4b6b-bfe1-fa7b04f602e7" />
 
 ## Team members
 | Name | Register No. |
 |------|--------------|
-| [Member 1] | [Reg No] |
-| [Member 2] | [Reg No] |
-| [Member 3] | [Reg No] |
+| Soundarya Sakthieevel | 7376261CS407 |
+| Soundariya G | 7376261CS406 |
+| Seshana Shri Subramanian | 7376261CS385 |
